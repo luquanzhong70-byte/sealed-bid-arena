@@ -1,0 +1,5 @@
+import {
+  "lu/sealed_bid_arena" @lib,
+}
+
+pkgtype(kind: "executable")
